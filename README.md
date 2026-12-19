@@ -12,6 +12,7 @@
 
 - 🌐 I build **fast, modern and responsive websites** that help businesses grow online
 - 💼 Business websites • E-commerce stores • Landing pages • Website redesign
+- 🧑‍💻 Tech stack: **HTML, CSS, JavaScript, Python with Django, Java Full Stack**
 - 📍 Based in **Indore, Madhya Pradesh, India**
 - 🎓 BTech in Computer Science
 - 📩 Have a project in mind? DM **"PROJECT"** on Instagram or X [@itsdevfaizan](https://instagram.com/itsdevfaizan)
@@ -19,12 +20,12 @@
 ## 🛠️ Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,php,mysql,wordpress,python,django,java,git,github" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,django,java,git,github" alt="Tech stack" />
 </p>
 
-- **WordPress & WooCommerce** — custom themes, stores, speed optimisation
-- **Frontend** — HTML, CSS, JavaScript, React
-- **Backend** — PHP, MySQL, Python, Django, Java
+- **Frontend** — HTML, CSS, JavaScript
+- **Backend** — Python with Django
+- **Full Stack** — Java Full Stack development
 
 ## 📊 GitHub Stats
 
