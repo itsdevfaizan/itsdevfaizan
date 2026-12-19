@@ -1,16 +1,41 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Faizan</h1>
+<h3 align="center">Web Developer | I build fast, modern websites for businesses</h3>
 
-<!--
-**itsdevfaizan/itsdevfaizan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://faizanwebdeveloper.infinityfreeapp.com"><img src="https://img.shields.io/badge/Portfolio-Visit-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/faizan-beg-4026412b8"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://instagram.com/itsdevfaizan"><img src="https://img.shields.io/badge/Instagram-@itsdevfaizan-e4405f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://x.com/itsdevfaizan"><img src="https://img.shields.io/badge/X-@itsdevfaizan-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+</p>
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌐 I build **fast, modern and responsive websites** that help businesses grow online
+- 💼 Business websites • E-commerce stores • Landing pages • Website redesign
+- 📍 Based in **Indore, Madhya Pradesh, India**
+- 🎓 BTech in Computer Science
+- 📩 Have a project in mind? DM **"PROJECT"** on Instagram or X [@itsdevfaizan](https://instagram.com/itsdevfaizan)
+
+## 🛠️ Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,php,mysql,wordpress,python,django,java,git,github" alt="Tech stack" />
+</p>
+
+- **WordPress & WooCommerce** — custom themes, stores, speed optimisation
+- **Frontend** — HTML, CSS, JavaScript, React
+- **Backend** — PHP, MySQL, Python, Django, Java
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=itsdevfaizan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsdevfaizan&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+## 🤝 Let's Connect
+
+- 🌐 Portfolio: [faizanwebdeveloper.infinityfreeapp.com](https://faizanwebdeveloper.infinityfreeapp.com)
+- 💼 LinkedIn: [linkedin.com/in/faizan-beg-4026412b8](https://www.linkedin.com/in/faizan-beg-4026412b8)
+- 📸 Instagram: [@itsdevfaizan](https://instagram.com/itsdevfaizan)
+- 🐦 X: [@itsdevfaizan](https://x.com/itsdevfaizan)
