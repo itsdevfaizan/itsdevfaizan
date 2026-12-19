@@ -20,7 +20,8 @@
 ## 🛠️ Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,django,java,wordpress,shopify,git,github" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,django,java,wordpress,git,github" alt="Tech stack" />
+  <img src="https://cdn.simpleicons.org/shopify/95BF47" height="48" alt="Shopify" />
 </p>
 
 - **Frontend** — HTML, CSS, JavaScript
