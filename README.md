@@ -29,6 +29,20 @@
 - **Full Stack** — Java Full Stack development
 - **CMS & E-commerce** — WordPress, Shopify
 
+## 🚀 Featured Projects
+
+### 🍽️ Zaika — Kitchen & Grill (Restaurant Website)
+Premium restaurant business website with menu filters, table booking form and mobile-first design.
+- 🔗 Live Demo: https://itsdevfaizan.github.io/restaurant-website/
+- 💻 Code: https://github.com/itsdevfaizan/restaurant-website
+- 🛠️ HTML • CSS • JavaScript
+
+### 🛍️ Noor Living (E-commerce Store)
+Fashion & lifestyle store demo with products, cart, checkout, search and wishlist.
+- 🔗 Live Demo: https://itsdevfaizan.github.io/ecommerce-store/
+- 💻 Code: https://github.com/itsdevfaizan/ecommerce-store
+- 🛠️ HTML • CSS • JavaScript
+
 ## 📊 GitHub Stats
 
 <p align="center">
